@@ -9,7 +9,10 @@
     "dev-container": "pnpm install && bash ./.devcontainer/dev.sh",
     "lint": "cd src && npx tsc && npx biome check --fix --unsafe",
     "proxy": "bash proxy.sh",
-    "test": "jest"
+    "test": "jest",
+    "e2e:install": "pnpm exec playwright install --with-deps chromium",
+    "e2e": "pnpm exec playwright test",
+    "e2e:smoke": "pnpm exec playwright test e2e/smoke.spec.ts"
   },
   "dependencies": {
     "@apollo/client": "4.3.8",
@@ -61,6 +64,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.8",
     "@jest/globals": "30.5.2",
+    "@playwright/test": "1.65.1",
     "@swc/core": "1.16.22",
     "@swc/jest": "0.2.39",
     "firebase-admin": "14.5.1",
