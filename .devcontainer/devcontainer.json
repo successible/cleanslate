@@ -9,8 +9,8 @@
   "runArgs": [
     "--init",
     "--network=cleanslate",
-    "--memory=6g",
-    "--memory-swap=8g"
+    "--memory=8g",
+    "--memory-swap=10g"
   ],
   "initializeCommand": ".devcontainer/create-network.sh",
   "postCreateCommand": "pnpm install",
@@ -55,6 +55,7 @@
     }
   },
   "containerEnv": {
-    "NODE_ENV": "development"
+    "NODE_ENV": "development",
+    "E2E_BASE_URL": "https://localhost:8443"
   }
 }

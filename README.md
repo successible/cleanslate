@@ -243,3 +243,53 @@ Finally, when inside the container:
 > Note: If you're using Podman, heads up! Make sure you have configured [docker compatibility](https://podman-desktop.io/docs/migrating-from-docker/managing-docker-compatibility). Also, make sure that your Podman machine has at least eight gigabytes of memory.
 
 [^1]: https://docs.docker.com/engine/install/
+
+### Testing
+
+#### Unit Tests
+
+```shell
+$ pnpm run test
+$ jest
+ PASS  src/helpers/getAuthenticationServerUrl.test.ts
+ PASS  src/helpers/isBrowser.test.ts
+  ● Console
+
+    console.log
+      TEST false
+
+      at Object.log (src/helpers/isBrowser.test.ts:23:13)
+
+ PASS  src/components/forms/ExerciseForm/helpers/getMETs.test.ts
+ PASS  src/components/forms/CalculateTargetForm/helpers/calculateTargets.test.ts
+ PASS  src/components/forms/ExerciseForm/helpers/calculateCaloriesFromMETs.test.ts
+ PASS  src/components/forms/CalculateTargetForm/helpers/calculateBodyFatPercentageUsingCUN_BAE.test.ts
+ PASS  src/components/forms/CalculateTargetForm/helpers/calculateBMRUsingKatchMcardle.test.ts
+ PASS  src/helpers/getApiUrl.test.ts
+ PASS  src/components/paginator/helpers/splitIntoPages.test.ts
+ PASS  src/components/forms/CalculateTargetForm/helpers/calculateIdealBodyWeightInKg.test.ts
+ PASS  src/helpers/zipObject.test.ts
+
+Test Suites: 11 passed, 11 total
+Tests:       27 passed, 27 total
+Snapshots:   0 total
+Time:        0.163 s, estimated 1 s
+Ran all test suites.
+```
+
+### E2E Tests
+
+> [!IMPORTANT]
+> These tests make use of [Playwright](https://playwright.dev/). After doing `pnpm i`, you must also run `pnpm run e2e:install`. This installs the chromium browser Playwright.
+
+Run all E2E Tests
+
+```shell
+$ pnpm run e2e
+```
+
+Run Smoke Tests
+
+```shell
+$ pnpm run e2e:smoke
+```
