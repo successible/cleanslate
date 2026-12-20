@@ -243,3 +243,28 @@ Finally, when inside the container:
 > Note: If you're using Podman, heads up! Make sure you have configured [docker compatibility](https://podman-desktop.io/docs/migrating-from-docker/managing-docker-compatibility). Also, make sure that your Podman machine has at least eight gigabytes of memory.
 
 [^1]: https://docs.docker.com/engine/install/
+
+### Testing
+
+#### Unit Tests
+
+```shell
+$ pnpm run test
+```
+
+### E2E Tests
+
+> [!IMPORTANT]
+> These tests make use of [Playwright](https://playwright.dev/). After doing `pnpm i`, you must also run `pnpm run e2e:install`. This installs the chromium browser Playwright.
+
+Run all E2E Tests
+
+```shell
+$ pnpm run e2e
+```
+
+Run Smoke Tests
+
+```shell
+$ pnpm run e2e:smoke
+```
