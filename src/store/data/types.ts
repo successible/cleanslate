@@ -21,11 +21,7 @@ export type Type =
   | 'exercise-log'
 
 export type Collections =
-  | 'foods'
-  | 'logs'
-  | 'recipes'
-  | 'quick-logs'
-  | 'exercise-logs'
+  'foods' | 'logs' | 'recipes' | 'quick-logs' | 'exercise-logs'
 
 export type DataSlice = {
   data: Data

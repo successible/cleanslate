@@ -15,9 +15,7 @@ export type CleanslateEvents = DataEvents & NavbarEvents & EditorEvents
 export type CleanslateSlices = DataSlice & NavbarSlice & EditorSlice
 
 export type AllEvents =
-  | keyof DataEvents
-  | keyof NavbarEvents
-  | keyof EditorEvents
+  keyof DataEvents | keyof NavbarEvents | keyof EditorEvents
 
 export const store = createStoreon<CleanslateSlices, CleanslateEvents>([
   navbar,
