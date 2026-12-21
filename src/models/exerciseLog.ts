@@ -8,8 +8,7 @@ import { uuid } from '../helpers/uuid'
 import type { Profile } from './profile'
 
 export type ExerciseCategory =
-  | (OtherActivity | SwimmingActivity | LiftingActivity)
-  | null
+  (OtherActivity | SwimmingActivity | LiftingActivity) | null
 
 export type ExerciseData = {
   amount: number
